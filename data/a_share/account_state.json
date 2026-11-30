@@ -2,8 +2,8 @@
   "strategy": "周月箱体复利战法2.1",
   "initial_capital": 10000.0,
   "cash": 4106.93,
-  "market_value": 5364.0,
-  "equity": 9470.93,
+  "market_value": 5436.0,
+  "equity": 9542.93,
   "holdings": [
     {
       "code": "600720",
@@ -16,8 +16,8 @@
       "stop_price": 4.975,
       "source_candidate_score": 84.552,
       "breach_count": 0,
-      "last_price": 4.47,
-      "market_value": 5364.0
+      "last_price": 4.53,
+      "market_value": 5436.0
     }
   ],
   "cycle": {
@@ -287,8 +287,8 @@
   ],
   "locked_realized_pnl": 457.53,
   "realized_pnl": 111.99,
-  "updated_at": "2026-11-28T02:18:25+08:00",
-  "market_date": "2026-11-28",
-  "generated_at": "2026-11-28T02:18:25+08:00",
-  "calculation_started_at": "2026-11-28T02:14:37+08:00"
+  "updated_at": "2026-11-30T17:55:12+08:00",
+  "market_date": "2026-11-30",
+  "generated_at": "2026-11-30T17:55:12+08:00",
+  "calculation_started_at": "2026-11-30T17:54:15+08:00"
 }
