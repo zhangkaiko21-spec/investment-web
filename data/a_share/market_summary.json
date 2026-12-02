@@ -1,153 +1,153 @@
 {
-  "generated_at": "2026-12-02T11:19:07+08:00",
+  "generated_at": "2026-12-02T11:23:53+08:00",
   "stocks": 5385,
-  "up": 2450,
-  "down": 2742,
-  "flat": 193,
-  "total_amount": 1046249821944.0,
+  "up": 2860,
+  "down": 2338,
+  "flat": 187,
+  "total_amount": 1064646223201.0,
   "top_gainers": [
     {
       "code": "688845",
       "name": "N傲拓",
-      "price": 68.9,
-      "pct_change": 278.988,
-      "amount": 1153385919.0
+      "price": 69.69,
+      "pct_change": 283.333,
+      "amount": 1173149887.0
     },
     {
       "code": "920092",
       "name": "汉鑫科技",
       "price": 39.94,
       "pct_change": 29.971,
-      "amount": 311045237.0
+      "amount": 314307736.0
     },
     {
       "code": "920564",
       "name": "天润科技",
       "price": 15.67,
       "pct_change": 29.934,
-      "amount": 102035188.0
+      "amount": 102336788.0
     },
     {
       "code": "300366",
       "name": "创意信息",
       "price": 7.19,
       "pct_change": 20.033,
-      "amount": 733191256.0
+      "amount": 733785869.0
     },
     {
       "code": "300270",
       "name": "中威电子",
       "price": 9.36,
       "pct_change": 20.0,
-      "amount": 168897116.0
+      "amount": 171517916.0
     },
     {
       "code": "300541",
       "name": "先进数通",
       "price": 11.34,
       "pct_change": 20.0,
-      "amount": 572433524.0
+      "amount": 578443044.0
     },
     {
       "code": "300921",
       "name": "南凌科技",
       "price": 14.94,
       "pct_change": 20.0,
-      "amount": 139054544.0
+      "amount": 139333922.0
     },
     {
       "code": "688030",
       "name": "山石网科",
       "price": 17.0,
       "pct_change": 19.972,
-      "amount": 177839873.0
+      "amount": 178048123.0
     },
     {
-      "code": "300287",
-      "name": "飞利信",
-      "price": 4.53,
-      "pct_change": 14.684,
-      "amount": 861084204.0
+      "code": "688023",
+      "name": "安恒信息",
+      "price": 48.44,
+      "pct_change": 16.163,
+      "amount": 380587036.0
     },
     {
       "code": "300369",
       "name": "绿盟科技",
-      "price": 13.91,
-      "pct_change": 14.016,
-      "amount": 2548791839.0
+      "price": 14.13,
+      "pct_change": 15.82,
+      "amount": 2563156834.0
     }
   ],
   "top_losers": [
     {
       "code": "688246",
       "name": "嘉和美康",
-      "price": 10.65,
-      "pct_change": -12.346,
-      "amount": 100634654.0
+      "price": 10.74,
+      "pct_change": -11.605,
+      "amount": 101875406.0
     },
     {
       "code": "001358",
       "name": "兴欣新材",
-      "price": 29.25,
-      "pct_change": -9.917,
-      "amount": 307062109.0
-    },
-    {
-      "code": "002241",
-      "name": "歌尔股份",
-      "price": 21.64,
-      "pct_change": -8.846,
-      "amount": 3367380283.0
+      "price": 29.23,
+      "pct_change": -9.978,
+      "amount": 312228783.0
     },
     {
       "code": "688077",
       "name": "XD大地熊",
-      "price": 22.38,
-      "pct_change": -8.578,
-      "amount": 127632528.0
+      "price": 22.39,
+      "pct_change": -8.538,
+      "amount": 129157317.0
     },
     {
       "code": "603739",
       "name": "蔚蓝生物",
       "price": 12.75,
       "pct_change": -8.537,
-      "amount": 315643865.0
+      "amount": 318020762.0
     },
     {
-      "code": "920807",
-      "name": "奔朗新材",
-      "price": 8.13,
-      "pct_change": -8.136,
-      "amount": 56058417.0
+      "code": "002241",
+      "name": "歌尔股份",
+      "price": 21.79,
+      "pct_change": -8.214,
+      "amount": 3423496737.0
     },
     {
       "code": "601188",
       "name": "龙江交通",
-      "price": 3.52,
-      "pct_change": -8.094,
-      "amount": 512176549.0
-    },
-    {
-      "code": "002378",
-      "name": "章源钨业",
-      "price": 15.96,
-      "pct_change": -8.012,
-      "amount": 651297066.0
-    },
-    {
-      "code": "600303",
-      "name": "曙光股份",
-      "price": 2.44,
-      "pct_change": -7.925,
-      "amount": 92931957.0
+      "price": 3.53,
+      "pct_change": -7.833,
+      "amount": 518163464.0
     },
     {
       "code": "920685",
       "name": "新芝生物",
-      "price": 11.9,
-      "pct_change": -7.752,
-      "amount": 74185644.0
+      "price": 11.89,
+      "pct_change": -7.829,
+      "amount": 74704356.0
+    },
+    {
+      "code": "002378",
+      "name": "章源钨业",
+      "price": 16.03,
+      "pct_change": -7.608,
+      "amount": 660349995.0
+    },
+    {
+      "code": "920807",
+      "name": "奔朗新材",
+      "price": 8.18,
+      "pct_change": -7.571,
+      "amount": 56750715.0
+    },
+    {
+      "code": "600303",
+      "name": "曙光股份",
+      "price": 2.45,
+      "pct_change": -7.547,
+      "amount": 93930218.0
     }
   ],
-  "calculation_started_at": "2026-12-02T11:19:07+08:00"
+  "calculation_started_at": "2026-12-02T11:23:53+08:00"
 }
