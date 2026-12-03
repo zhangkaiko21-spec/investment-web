@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:16:35+08:00",
+  "generated_at": "2026-12-03T16:21:27+08:00",
   "mode": "intraday",
   "cycle_id": 4,
   "cycle_status": "active",
@@ -81,7 +81,7 @@
       "secondary_price": 15.94,
       "secondary_time": "20261203161438",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 117.1
+      "secondary_age_seconds": 409.8
     },
     {
       "code": "600512",
@@ -111,7 +111,7 @@
       "secondary_price": 1.73,
       "secondary_time": "20261203161459",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 96.1
+      "secondary_age_seconds": 388.8
     },
     {
       "code": "600794",
@@ -141,8 +141,8 @@
       "secondary_price": 2.76,
       "secondary_time": "20261203161458",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 97.1
+      "secondary_age_seconds": 389.8
     }
   ],
-  "calculation_started_at": "2026-12-03T16:16:35+08:00"
+  "calculation_started_at": "2026-12-03T16:21:27+08:00"
 }

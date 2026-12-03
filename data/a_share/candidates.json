@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:16:35+08:00",
+  "generated_at": "2026-12-03T16:21:27+08:00",
   "market_date": "2026-12-03",
   "requested_mode": "intraday",
   "effective_mode": "intraday",
@@ -41,7 +41,7 @@
       "secondary_price": 15.94,
       "secondary_time": "20261203161438",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 117.1
+      "secondary_age_seconds": 409.8
     },
     {
       "code": "600512",
@@ -71,7 +71,7 @@
       "secondary_price": 1.73,
       "secondary_time": "20261203161459",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 96.1
+      "secondary_age_seconds": 388.8
     },
     {
       "code": "600794",
@@ -101,7 +101,7 @@
       "secondary_price": 2.76,
       "secondary_time": "20261203161458",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 97.1
+      "secondary_age_seconds": 389.8
     },
     {
       "code": "001227",
@@ -131,7 +131,7 @@
       "secondary_price": 2.06,
       "secondary_time": "20261203161454",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 101.1
+      "secondary_age_seconds": 393.8
     },
     {
       "code": "603018",
@@ -161,7 +161,7 @@
       "secondary_price": 4.67,
       "secondary_time": "20261203161458",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 97.1
+      "secondary_age_seconds": 389.8
     },
     {
       "code": "600017",
@@ -191,7 +191,7 @@
       "secondary_price": 2.59,
       "secondary_time": "20261203161449",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 106.1
+      "secondary_age_seconds": 398.8
     },
     {
       "code": "600195",
@@ -221,7 +221,7 @@
       "secondary_price": 5.69,
       "secondary_time": "20261203161500",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 95.1
+      "secondary_age_seconds": 387.8
     },
     {
       "code": "002391",
@@ -251,7 +251,7 @@
       "secondary_price": 4.63,
       "secondary_time": "20261203161430",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 125.1
+      "secondary_age_seconds": 417.8
     },
     {
       "code": "600305",
@@ -281,7 +281,7 @@
       "secondary_price": 6.65,
       "secondary_time": "20261203161437",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 118.1
+      "secondary_age_seconds": 410.8
     },
     {
       "code": "601211",
@@ -311,8 +311,8 @@
       "secondary_price": 15.84,
       "secondary_time": "20261203161454",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 101.1
+      "secondary_age_seconds": 393.8
     }
   ],
-  "calculation_started_at": "2026-12-03T16:15:38+08:00"
+  "calculation_started_at": "2026-12-03T16:18:21+08:00"
 }
