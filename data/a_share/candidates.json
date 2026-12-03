@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:54:12+08:00",
+  "generated_at": "2026-12-03T16:00:58+08:00",
   "market_date": "2026-12-03",
   "requested_mode": "intraday",
   "effective_mode": "intraday",
@@ -39,9 +39,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 15.94,
-      "secondary_time": "20261203155408",
+      "secondary_time": "20261203160038",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 4.3
+      "secondary_age_seconds": 20.1
     },
     {
       "code": "600512",
@@ -69,9 +69,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 1.73,
-      "secondary_time": "20261203155359",
+      "secondary_time": "20261203160044",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 13.3
+      "secondary_age_seconds": 14.1
     },
     {
       "code": "600794",
@@ -99,9 +99,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 2.76,
-      "secondary_time": "20261203155358",
+      "secondary_time": "20261203160047",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 14.3
+      "secondary_age_seconds": 11.1
     },
     {
       "code": "001227",
@@ -129,9 +129,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 2.06,
-      "secondary_time": "20261203155354",
+      "secondary_time": "20261203160054",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 18.3
+      "secondary_age_seconds": 4.1
     },
     {
       "code": "603018",
@@ -159,9 +159,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 4.67,
-      "secondary_time": "20261203155358",
+      "secondary_time": "20261203160042",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 14.3
+      "secondary_age_seconds": 16.1
     },
     {
       "code": "600017",
@@ -189,9 +189,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 2.59,
-      "secondary_time": "20261203155349",
+      "secondary_time": "20261203160049",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 23.3
+      "secondary_age_seconds": 9.1
     },
     {
       "code": "600195",
@@ -219,9 +219,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 5.69,
-      "secondary_time": "20261203155407",
+      "secondary_time": "20261203160037",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 5.3
+      "secondary_age_seconds": 21.1
     },
     {
       "code": "002391",
@@ -249,9 +249,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 4.63,
-      "secondary_time": "20261203155330",
+      "secondary_time": "20261203160030",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 42.3
+      "secondary_age_seconds": 28.1
     },
     {
       "code": "600305",
@@ -279,9 +279,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 6.65,
-      "secondary_time": "20261203155407",
+      "secondary_time": "20261203160037",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 5.3
+      "secondary_age_seconds": 21.1
     },
     {
       "code": "601211",
@@ -309,10 +309,10 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 15.84,
-      "secondary_time": "20261203155354",
+      "secondary_time": "20261203160054",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 18.3
+      "secondary_age_seconds": 4.1
     }
   ],
-  "calculation_started_at": "2026-12-03T15:53:10+08:00"
+  "calculation_started_at": "2026-12-03T15:59:43+08:00"
 }

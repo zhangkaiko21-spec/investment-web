@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:54:12+08:00",
+  "generated_at": "2026-12-03T16:00:58+08:00",
   "mode": "intraday",
   "cycle_id": 4,
   "cycle_status": "active",
@@ -79,9 +79,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 15.94,
-      "secondary_time": "20261203155408",
+      "secondary_time": "20261203160038",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 4.3
+      "secondary_age_seconds": 20.1
     },
     {
       "code": "600512",
@@ -109,9 +109,9 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 1.73,
-      "secondary_time": "20261203155359",
+      "secondary_time": "20261203160044",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 13.3
+      "secondary_age_seconds": 14.1
     },
     {
       "code": "600794",
@@ -139,10 +139,10 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 2.76,
-      "secondary_time": "20261203155358",
+      "secondary_time": "20261203160047",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 14.3
+      "secondary_age_seconds": 11.1
     }
   ],
-  "calculation_started_at": "2026-12-03T15:54:12+08:00"
+  "calculation_started_at": "2026-12-03T16:00:58+08:00"
 }
