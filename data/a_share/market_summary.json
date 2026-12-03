@@ -1,153 +1,153 @@
 {
-  "generated_at": "2026-12-03T13:15:59+08:00",
+  "generated_at": "2026-12-03T15:50:56+08:00",
   "stocks": 5386,
-  "up": 3456,
-  "down": 1729,
-  "flat": 201,
-  "total_amount": 1131345911837.0,
+  "up": 3411,
+  "down": 1808,
+  "flat": 167,
+  "total_amount": 1633510932986.0,
   "top_gainers": [
-    {
-      "code": "920319",
-      "name": "N天广实",
-      "price": 76.57,
-      "pct_change": 37.592,
-      "amount": 376286160.0
-    },
     {
       "code": "920304",
       "name": "迪尔化工",
       "price": 10.08,
       "pct_change": 29.897,
-      "amount": 114138578.0
+      "amount": 117560123.0
+    },
+    {
+      "code": "920319",
+      "name": "N天广实",
+      "price": 71.97,
+      "pct_change": 29.326,
+      "amount": 518719634.0
     },
     {
       "code": "300641",
       "name": "正丹股份",
       "price": 13.42,
       "pct_change": 20.036,
-      "amount": 237998566.0
+      "amount": 249896067.0
+    },
+    {
+      "code": "688171",
+      "name": "纬德信息",
+      "price": 25.06,
+      "pct_change": 20.019,
+      "amount": 203621634.0
     },
     {
       "code": "300520",
       "name": "科大国创",
       "price": 25.79,
       "pct_change": 20.009,
-      "amount": 658158020.0
+      "amount": 1239248502.0
+    },
+    {
+      "code": "688030",
+      "name": "山石网科",
+      "price": 20.4,
+      "pct_change": 20.0,
+      "amount": 549009961.0
     },
     {
       "code": "688146",
       "name": "中船特气",
       "price": 179.76,
       "pct_change": 20.0,
-      "amount": 3912137786.0
+      "amount": 4272900350.0
+    },
+    {
+      "code": "688489",
+      "name": "三未信安",
+      "price": 41.34,
+      "pct_change": 20.0,
+      "amount": 814213191.0
     },
     {
       "code": "301311",
       "name": "昆船智能",
       "price": 18.48,
       "pct_change": 20.0,
-      "amount": 406432617.0
+      "amount": 431145791.0
     },
     {
       "code": "301518",
       "name": "长华化学",
       "price": 22.44,
       "pct_change": 20.0,
-      "amount": 151698715.0
-    },
-    {
-      "code": "301208",
-      "name": "中亦科技",
-      "price": 32.11,
-      "pct_change": 19.993,
-      "amount": 190663495.0
-    },
-    {
-      "code": "301212",
-      "name": "联盛化学",
-      "price": 22.58,
-      "pct_change": 19.979,
-      "amount": 45289418.0
-    },
-    {
-      "code": "920489",
-      "name": "佳先股份",
-      "price": 14.89,
-      "pct_change": 16.601,
-      "amount": 227895913.0
+      "amount": 154588987.0
     }
   ],
   "top_losers": [
     {
-      "code": "920152",
-      "name": "昆工科技",
-      "price": 8.23,
-      "pct_change": -13.094,
-      "amount": 37750811.0
+      "code": "300703",
+      "name": "创源股份",
+      "price": 15.19,
+      "pct_change": -11.325,
+      "amount": 607099379.0
     },
     {
       "code": "300413",
       "name": "芒果超媒",
-      "price": 27.35,
-      "pct_change": -10.592,
-      "amount": 2738689332.0
+      "price": 27.16,
+      "pct_change": -11.213,
+      "amount": 3624685076.0
+    },
+    {
+      "code": "920152",
+      "name": "昆工科技",
+      "price": 8.42,
+      "pct_change": -11.088,
+      "amount": 69427726.0
+    },
+    {
+      "code": "688757",
+      "name": "胜科纳米",
+      "price": 34.79,
+      "pct_change": -11.0,
+      "amount": 1267462745.0
+    },
+    {
+      "code": "300006",
+      "name": "莱美药业",
+      "price": 8.26,
+      "pct_change": -10.509,
+      "amount": 1579737434.0
+    },
+    {
+      "code": "600715",
+      "name": "文投控股",
+      "price": 2.48,
+      "pct_change": -10.145,
+      "amount": 1519926404.0
+    },
+    {
+      "code": "002651",
+      "name": "利君股份",
+      "price": 8.16,
+      "pct_change": -10.033,
+      "amount": 673276562.0
+    },
+    {
+      "code": "002579",
+      "name": "中京电子",
+      "price": 20.13,
+      "pct_change": -10.013,
+      "amount": 4251746488.0
+    },
+    {
+      "code": "605018",
+      "name": "长华集团",
+      "price": 11.87,
+      "pct_change": -10.008,
+      "amount": 316813294.0
     },
     {
       "code": "600814",
       "name": "杭州解百",
       "price": 7.92,
       "pct_change": -10.0,
-      "amount": 649793611.0
-    },
-    {
-      "code": "002771",
-      "name": "真视通",
-      "price": 17.15,
-      "pct_change": -9.974,
-      "amount": 1001078481.0
-    },
-    {
-      "code": "600280",
-      "name": "中央商场",
-      "price": 3.18,
-      "pct_change": -9.915,
-      "amount": 499754589.0
-    },
-    {
-      "code": "603687",
-      "name": "大胜达",
-      "price": 14.19,
-      "pct_change": -9.79,
-      "amount": 901064169.0
-    },
-    {
-      "code": "002122",
-      "name": "汇洲智能",
-      "price": 3.43,
-      "pct_change": -9.737,
-      "amount": 955311395.0
-    },
-    {
-      "code": "605018",
-      "name": "长华集团",
-      "price": 11.94,
-      "pct_change": -9.477,
-      "amount": 251167760.0
-    },
-    {
-      "code": "002872",
-      "name": "天圣制药",
-      "price": 8.26,
-      "pct_change": -9.231,
-      "amount": 576707751.0
-    },
-    {
-      "code": "300703",
-      "name": "创源股份",
-      "price": 15.55,
-      "pct_change": -9.224,
-      "amount": 405829615.0
+      "amount": 845759449.0
     }
   ],
-  "calculation_started_at": "2026-12-03T13:15:59+08:00"
+  "calculation_started_at": "2026-12-03T15:50:55+08:00"
 }
