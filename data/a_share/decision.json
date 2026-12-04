@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T23:24:12+08:00",
-  "mode": "intraday",
+  "generated_at": "2026-12-05T01:12:08+08:00",
+  "mode": "bootstrap",
   "cycle_id": 5,
   "cycle_status": "scheduled",
   "cycle_start": "2026-12-07",
   "forced_close": "2027-01-07",
-  "natural_days_left": 34,
+  "natural_days_left": 33,
   "trading_days_left": 0,
   "equity": 9355.25,
   "target_equity": 9823.01,
@@ -15,10 +15,10 @@
   "can_open": false,
   "strict_mode": true,
   "selected_candidate": null,
-  "market_date": "2026-12-04",
-  "requested_mode": "intraday",
-  "effective_mode": "intraday",
-  "mode_reason": "intraday observation",
+  "market_date": "2026-12-05",
+  "requested_mode": "bootstrap",
+  "effective_mode": "bootstrap",
+  "mode_reason": "history maintenance",
   "pipeline_ok": true,
   "trade_allowed": false,
   "actions": [],
@@ -38,5 +38,5 @@
     }
   },
   "top_candidates": [],
-  "calculation_started_at": "2026-12-04T23:24:12+08:00"
+  "calculation_started_at": "2026-12-05T01:12:08+08:00"
 }
