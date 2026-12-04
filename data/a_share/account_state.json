@@ -1,33 +1,18 @@
 {
   "strategy": "周月箱体复利战法2.1",
   "initial_capital": 10000.0,
-  "cash": 4106.93,
-  "market_value": 5316.0,
-  "equity": 9422.93,
-  "holdings": [
-    {
-      "code": "600720",
-      "name": "中交设计",
-      "shares": 1200,
-      "cost": 5.0,
-      "buy_fees": 5.06,
-      "buy_time": "2026-10-22T14:40:47+08:00",
-      "target_price": 5.175,
-      "stop_price": 4.975,
-      "source_candidate_score": 84.552,
-      "breach_count": 0,
-      "last_price": 4.43,
-      "market_value": 5316.0
-    }
-  ],
+  "cash": 9355.25,
+  "market_value": 0.0,
+  "equity": 9355.25,
+  "holdings": [],
   "cycle": {
-    "id": 4,
-    "start": "2026-09-29",
-    "forced_close": "2026-10-29",
-    "starting_capital": 10305.09,
+    "id": 5,
+    "start": "2026-12-07",
+    "forced_close": "2027-01-07",
+    "starting_capital": 9355.25,
     "target_min": 0.05,
     "target_max": 0.1,
-    "status": "active"
+    "status": "scheduled"
   },
   "locked_trades": [
     {
@@ -254,6 +239,20 @@
       "candidate_score": 84.552,
       "target_price": 5.175,
       "stop_price": 4.975
+    },
+    {
+      "id": "2026-12-04-SELL-600720-1200-4.3800",
+      "timestamp": "2026-12-04T14:41:12+08:00",
+      "action": "SELL",
+      "code": "600720",
+      "name": "中交设计",
+      "shares": 1200,
+      "price": 4.38,
+      "gross": 5256.0,
+      "fees": 7.68,
+      "net_cash": 5248.32,
+      "realized_pnl": -756.74,
+      "reason": "本轮到期强制结算"
     }
   ],
   "completed_cycles": [
@@ -283,12 +282,21 @@
       "reason": "到期结算",
       "ending_equity": 10305.09,
       "return_pct": -1.4577
+    },
+    {
+      "cycle_id": 4,
+      "start": "2026-09-29",
+      "forced_close": "2026-10-29",
+      "closed_at": "2026-12-04",
+      "reason": "到期结算",
+      "ending_equity": 9355.25,
+      "return_pct": -9.2172
     }
   ],
   "locked_realized_pnl": 457.53,
-  "realized_pnl": 111.99,
-  "updated_at": "2026-12-04T11:18:32+08:00",
+  "realized_pnl": -644.75,
+  "updated_at": "2026-12-04T14:42:38+08:00",
   "market_date": "2026-12-04",
-  "generated_at": "2026-12-04T11:18:32+08:00",
-  "calculation_started_at": "2026-12-04T11:17:38+08:00"
+  "generated_at": "2026-12-04T14:42:38+08:00",
+  "calculation_started_at": "2026-12-04T14:41:27+08:00"
 }
