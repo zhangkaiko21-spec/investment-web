@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T14:42:38+08:00",
+  "generated_at": "2026-12-04T23:05:19+08:00",
   "market_date": "2026-12-04",
   "ok": true,
   "pipeline_ok": true,
-  "trade_allowed": true,
-  "requested_mode": "decision",
-  "effective_mode": "decision",
-  "mode_reason": "inside Beijing tail decision window 14:35-14:58",
-  "market_session": "afternoon",
-  "elapsed_seconds": 70.33,
+  "trade_allowed": false,
+  "requested_mode": "intraday",
+  "effective_mode": "intraday",
+  "mode_reason": "intraday observation",
+  "market_session": "after_close",
+  "elapsed_seconds": 111.08,
   "spot_count": 5386,
-  "candidate_count": 10,
+  "candidate_count": 0,
   "primary_source": "sina_spot",
   "sources": [
     {
@@ -18,33 +18,33 @@
       "ok": true,
       "records": 5386,
       "error": null,
-      "timestamp": "2026-12-04T14:42:34+08:00"
+      "timestamp": "2026-12-04T23:05:15+08:00"
     },
     {
       "name": "tencent_quote",
       "ok": true,
       "records": 25,
       "error": null,
-      "timestamp": "2026-12-04T14:42:38+08:00"
+      "timestamp": "2026-12-04T23:05:19+08:00"
     }
   ],
   "history": {
     "policy": "read_only_intraday",
-    "eligible": 3654,
+    "eligible": 3809,
     "requested": 0,
     "refreshed": 0,
     "cached": 5166,
-    "eligible_covered": 3632,
+    "eligible_covered": 3786,
     "coverage_pct": 99.4,
     "errors": []
   },
   "freshness": {
-    "quote_received_at": "2026-12-04T14:41:27+08:00",
+    "quote_received_at": "2026-12-04T23:03:28+08:00",
     "fresh": true,
     "maximum_trade_age_seconds": 900
   },
   "data_freshness_note": "本次全市场行情源为sina_spot；最终候选使用腾讯报价交叉验证。券商App与公开源冲突时，以券商App为最终执行依据。",
   "invariants_ok": true,
-  "started_at": "2026-12-04T14:41:27+08:00",
-  "validated_at": "2026-12-04T14:42:38+08:00"
+  "started_at": "2026-12-04T23:03:28+08:00",
+  "validated_at": "2026-12-04T23:05:19+08:00"
 }
