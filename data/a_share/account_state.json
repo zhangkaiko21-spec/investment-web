@@ -12,7 +12,7 @@
     "starting_capital": 9355.25,
     "target_min": 0.05,
     "target_max": 0.1,
-    "status": "scheduled"
+    "status": "active"
   },
   "locked_trades": [
     {
@@ -295,8 +295,8 @@
   ],
   "locked_realized_pnl": 457.53,
   "realized_pnl": -644.75,
-  "updated_at": "2026-12-05T01:12:08+08:00",
-  "market_date": "2026-12-05",
-  "generated_at": "2026-12-05T01:12:08+08:00",
-  "calculation_started_at": "2026-12-05T01:03:07+08:00"
+  "updated_at": "2026-12-07T17:54:11+08:00",
+  "market_date": "2026-12-07",
+  "generated_at": "2026-12-07T17:54:11+08:00",
+  "calculation_started_at": "2026-12-07T17:52:58+08:00"
 }
