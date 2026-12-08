@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:54:09+08:00",
+  "generated_at": "2026-12-09T02:48:25+08:00",
   "mode": "intraday",
   "cycle_id": 5,
   "cycle_status": "active",
@@ -38,5 +38,5 @@
     }
   },
   "top_candidates": [],
-  "calculation_started_at": "2026-12-09T00:54:08+08:00"
+  "calculation_started_at": "2026-12-09T02:48:25+08:00"
 }
