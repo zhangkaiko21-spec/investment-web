@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T23:02:33+08:00",
+  "generated_at": "2026-12-10T03:06:32+08:00",
   "mode": "intraday",
   "cycle_id": 5,
   "cycle_status": "active",
   "cycle_start": "2026-12-07",
   "forced_close": "2027-01-07",
-  "natural_days_left": 29,
-  "trading_days_left": 21,
+  "natural_days_left": 28,
+  "trading_days_left": 20,
   "equity": 9355.25,
   "target_equity": 9823.01,
   "gap_to_target": 467.76,
@@ -15,7 +15,7 @@
   "can_open": false,
   "strict_mode": false,
   "selected_candidate": null,
-  "market_date": "2026-12-09",
+  "market_date": "2026-12-10",
   "requested_mode": "intraday",
   "effective_mode": "intraday",
   "mode_reason": "intraday observation",
@@ -38,5 +38,5 @@
     }
   },
   "top_candidates": [],
-  "calculation_started_at": "2026-12-09T23:02:33+08:00"
+  "calculation_started_at": "2026-12-10T03:06:32+08:00"
 }
