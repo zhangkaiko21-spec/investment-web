@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T23:45:03+08:00",
-  "market_date": "2026-12-14",
+  "generated_at": "2026-12-15T01:39:07+08:00",
+  "market_date": "2026-12-15",
   "requested_mode": "intraday",
   "effective_mode": "intraday",
   "count": 0,
@@ -13,5 +13,5 @@
     "min_reward_risk": 1.5
   },
   "candidates": [],
-  "calculation_started_at": "2026-12-14T23:43:35+08:00"
+  "calculation_started_at": "2026-12-15T01:38:06+08:00"
 }
