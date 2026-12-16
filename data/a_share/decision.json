@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:30:49+08:00",
+  "generated_at": "2026-12-16T10:32:03+08:00",
   "mode": "intraday",
   "cycle_id": 5,
   "cycle_status": "active",
@@ -43,9 +43,9 @@
       "name": "腾达建设",
       "price": 1.68,
       "pct_change": -1.754,
-      "amount": 10439745.0,
+      "amount": 10458458.0,
       "source": "sina",
-      "quote_time": "10:29:48",
+      "quote_time": "10:31:00",
       "low15": 2.01,
       "high15": 2.11,
       "width15_pct": 4.975,
@@ -64,18 +64,18 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 1.68,
-      "secondary_time": "20261216103045",
+      "secondary_time": "20261216103200",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 4.0
+      "secondary_age_seconds": 3.0
     },
     {
       "code": "600794",
       "name": "保税科技",
-      "price": 2.74,
-      "pct_change": -0.364,
-      "amount": 8481923.0,
+      "price": 2.73,
+      "pct_change": -0.727,
+      "amount": 8526424.0,
       "source": "sina",
-      "quote_time": "10:29:50",
+      "quote_time": "10:31:08",
       "low15": 3.13,
       "high15": 3.28,
       "width15_pct": 4.792,
@@ -85,7 +85,7 @@
       "width60_pct": 13.805,
       "position60": 0.0,
       "recovery_score": 1.0,
-      "reward_risk": 16.423,
+      "reward_risk": 16.789,
       "target_price": 3.28,
       "stop_price": 3.1143,
       "score": 78.454,
@@ -94,18 +94,18 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 2.73,
-      "secondary_time": "20261216103044",
-      "price_diff_pct": 0.365,
-      "secondary_age_seconds": 5.0
+      "secondary_time": "20261216103156",
+      "price_diff_pct": 0.0,
+      "secondary_age_seconds": 7.0
     },
     {
       "code": "603018",
       "name": "华设集团",
       "price": 4.7,
       "pct_change": -1.674,
-      "amount": 13868914.0,
+      "amount": 13884908.0,
       "source": "sina",
-      "quote_time": "10:29:52",
+      "quote_time": "10:31:07",
       "low15": 4.91,
       "high15": 5.36,
       "width15_pct": 9.165,
@@ -124,10 +124,10 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 4.7,
-      "secondary_time": "20261216103043",
+      "secondary_time": "20261216103201",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 6.0
+      "secondary_age_seconds": 2.0
     }
   ],
-  "calculation_started_at": "2026-12-16T10:30:49+08:00"
+  "calculation_started_at": "2026-12-16T10:32:03+08:00"
 }

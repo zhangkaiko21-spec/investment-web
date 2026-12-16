@@ -1,153 +1,153 @@
 {
-  "generated_at": "2026-12-16T10:30:49+08:00",
+  "generated_at": "2026-12-16T10:32:03+08:00",
   "stocks": 5385,
-  "up": 700,
-  "down": 4632,
-  "flat": 53,
-  "total_amount": 583241973542.0,
+  "up": 680,
+  "down": 4648,
+  "flat": 57,
+  "total_amount": 588036132080.0,
   "top_gainers": [
     {
       "code": "300608",
       "name": "思特奇",
       "price": 10.75,
       "pct_change": 19.978,
-      "amount": 441224540.0
+      "amount": 443184265.0
     },
     {
       "code": "301629",
       "name": "矽电股份",
-      "price": 206.58,
-      "pct_change": 12.162,
-      "amount": 409648974.0
+      "price": 205.81,
+      "pct_change": 11.744,
+      "amount": 412474925.0
     },
     {
       "code": "688797",
       "name": "臻宝科技",
-      "price": 212.51,
-      "pct_change": 10.223,
-      "amount": 1069490012.0
+      "price": 212.66,
+      "pct_change": 10.301,
+      "amount": 1075246272.0
     },
     {
       "code": "000068",
       "name": "华控赛格",
       "price": 2.92,
       "pct_change": 10.189,
-      "amount": 62352723.0
+      "amount": 62392727.0
     },
     {
       "code": "000546",
       "name": "金圆股份",
       "price": 3.93,
       "pct_change": 10.084,
-      "amount": 49891877.0
+      "amount": 49914278.0
     },
     {
       "code": "600376",
       "name": "首开股份",
       "price": 3.17,
       "pct_change": 10.069,
-      "amount": 131986903.0
+      "amount": 132215777.0
     },
     {
       "code": "601777",
       "name": "千里科技",
       "price": 6.78,
       "pct_change": 10.065,
-      "amount": 103206882.0
+      "amount": 103292310.0
     },
     {
       "code": "000676",
       "name": "智度股份",
       "price": 6.79,
       "pct_change": 10.049,
-      "amount": 551503451.0
+      "amount": 552283622.0
     },
     {
       "code": "603399",
       "name": "永杉锂业",
       "price": 10.74,
       "pct_change": 10.041,
-      "amount": 473585756.0
+      "amount": 474630758.0
     },
     {
       "code": "603690",
       "name": "至纯科技",
       "price": 20.96,
       "pct_change": 10.026,
-      "amount": 467908582.0
+      "amount": 470182742.0
     }
   ],
   "top_losers": [
     {
       "code": "300949",
       "name": "奥雅股份",
-      "price": 47.06,
-      "pct_change": -19.665,
-      "amount": 403358493.0
+      "price": 47.0,
+      "pct_change": -19.768,
+      "amount": 403983460.0
     },
     {
       "code": "301313",
       "name": "凡拓数创",
-      "price": 67.7,
-      "pct_change": -15.901,
-      "amount": 1405135745.0
+      "price": 68.1,
+      "pct_change": -15.404,
+      "amount": 1408799573.0
     },
     {
       "code": "300559",
       "name": "佳发教育",
-      "price": 9.95,
-      "pct_change": -13.778,
-      "amount": 157176096.0
+      "price": 9.97,
+      "pct_change": -13.605,
+      "amount": 157488773.0
     },
     {
       "code": "688793",
       "name": "倍轻松",
-      "price": 11.47,
-      "pct_change": -10.67,
-      "amount": 27296623.0
+      "price": 11.45,
+      "pct_change": -10.826,
+      "amount": 27554419.0
     },
     {
       "code": "002685",
       "name": "华东重机",
       "price": 8.33,
       "pct_change": -10.043,
-      "amount": 52370710.0
+      "amount": 52477334.0
     },
     {
       "code": "600396",
       "name": "华电辽能",
       "price": 9.05,
       "pct_change": -10.04,
-      "amount": 1322050424.0
+      "amount": 1329736030.0
     },
     {
       "code": "000721",
       "name": "西安饮食",
       "price": 8.97,
       "pct_change": -10.03,
-      "amount": 426237505.0
-    },
-    {
-      "code": "000978",
-      "name": "桂林旅游",
-      "price": 5.92,
-      "pct_change": -10.03,
-      "amount": 424613282.0
+      "amount": 426284149.0
     },
     {
       "code": "603137",
       "name": "恒尚节能",
       "price": 13.73,
       "pct_change": -10.026,
-      "amount": 47604003.0
+      "amount": 47679518.0
     },
     {
       "code": "000530",
       "name": "冰山冷热",
       "price": 11.13,
       "pct_change": -10.024,
-      "amount": 680804179.0
+      "amount": 681133627.0
+    },
+    {
+      "code": "002771",
+      "name": "真视通",
+      "price": 13.38,
+      "pct_change": -10.02,
+      "amount": 142351194.0
     }
   ],
-  "calculation_started_at": "2026-12-16T10:30:49+08:00"
+  "calculation_started_at": "2026-12-16T10:32:03+08:00"
 }
