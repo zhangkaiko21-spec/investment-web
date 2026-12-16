@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:40:00+08:00",
+  "generated_at": "2026-12-16T10:41:09+08:00",
   "mode": "intraday",
   "cycle_id": 5,
   "cycle_status": "active",
@@ -41,11 +41,11 @@
     {
       "code": "600512",
       "name": "腾达建设",
-      "price": 1.68,
-      "pct_change": -1.754,
-      "amount": 12217197.0,
+      "price": 1.69,
+      "pct_change": -1.17,
+      "amount": 12229195.0,
       "source": "sina",
-      "quote_time": "10:39:06",
+      "quote_time": "10:40:18",
       "low15": 2.01,
       "high15": 2.11,
       "width15_pct": 4.975,
@@ -55,7 +55,7 @@
       "width60_pct": 13.158,
       "position60": 0.0,
       "recovery_score": 1.0,
-      "reward_risk": 21.329,
+      "reward_risk": 20.71,
       "target_price": 2.11,
       "stop_price": 1.9999,
       "score": 78.94,
@@ -63,19 +63,19 @@
       "history_date": "2026-10-13",
       "verified": true,
       "secondary_source": "tencent",
-      "secondary_price": 1.69,
-      "secondary_time": "20261216103957",
-      "price_diff_pct": 0.5952,
-      "secondary_age_seconds": 3.6
+      "secondary_price": 1.68,
+      "secondary_time": "20261216104106",
+      "price_diff_pct": 0.5917,
+      "secondary_age_seconds": 3.4
     },
     {
       "code": "600794",
       "name": "保税科技",
       "price": 2.74,
       "pct_change": -0.364,
-      "amount": 9470421.0,
+      "amount": 9473428.0,
       "source": "sina",
-      "quote_time": "10:39:11",
+      "quote_time": "10:40:23",
       "low15": 3.13,
       "high15": 3.28,
       "width15_pct": 4.792,
@@ -94,18 +94,18 @@
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 2.74,
-      "secondary_time": "20261216103944",
+      "secondary_time": "20261216104105",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 16.6
+      "secondary_age_seconds": 4.4
     },
     {
       "code": "603018",
       "name": "华设集团",
       "price": 4.7,
       "pct_change": -1.674,
-      "amount": 14457407.0,
+      "amount": 14565638.0,
       "source": "sina",
-      "quote_time": "10:39:10",
+      "quote_time": "10:40:10",
       "low15": 4.91,
       "high15": 5.36,
       "width15_pct": 9.165,
@@ -118,16 +118,16 @@
       "reward_risk": 11.702,
       "target_price": 5.36,
       "stop_price": 4.8855,
-      "score": 76.72,
+      "score": 76.721,
       "history_source": "tencent",
       "history_date": "2026-10-15",
       "verified": true,
       "secondary_source": "tencent",
       "secondary_price": 4.7,
-      "secondary_time": "20261216103955",
+      "secondary_time": "20261216104107",
       "price_diff_pct": 0.0,
-      "secondary_age_seconds": 5.6
+      "secondary_age_seconds": 2.4
     }
   ],
-  "calculation_started_at": "2026-12-16T10:40:00+08:00"
+  "calculation_started_at": "2026-12-16T10:41:09+08:00"
 }
