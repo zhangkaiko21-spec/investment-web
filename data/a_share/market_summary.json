@@ -1,153 +1,153 @@
 {
-  "generated_at": "2026-12-17T03:12:36+08:00",
+  "generated_at": "2026-12-17T15:21:45+08:00",
   "stocks": 5385,
-  "up": 1452,
-  "down": 3821,
-  "flat": 112,
-  "total_amount": 1403385104949.0,
+  "up": 2689,
+  "down": 2469,
+  "flat": 227,
+  "total_amount": 1352411618672.0,
   "top_gainers": [
     {
-      "code": "300508",
-      "name": "维宏股份",
-      "price": 54.96,
-      "pct_change": 20.0,
-      "amount": 1069820785.0
+      "code": "920876",
+      "name": "慧为智能",
+      "price": 19.24,
+      "pct_change": 30.0,
+      "amount": 153502959.0
     },
     {
-      "code": "301391",
-      "name": "卡莱特",
-      "price": 72.86,
-      "pct_change": 19.993,
-      "amount": 1175714485.0
+      "code": "301602",
+      "name": "超研股份",
+      "price": 14.57,
+      "pct_change": 20.016,
+      "amount": 147760357.0
     },
     {
       "code": "300608",
       "name": "思特奇",
-      "price": 10.75,
-      "pct_change": 19.978,
-      "amount": 474574146.0
+      "price": 12.9,
+      "pct_change": 20.0,
+      "amount": 380692477.0
     },
     {
-      "code": "920701",
-      "name": "豪声电子",
-      "price": 9.76,
-      "pct_change": 16.468,
-      "amount": 59013558.0
+      "code": "300638",
+      "name": "广和通",
+      "price": 21.25,
+      "pct_change": 19.989,
+      "amount": 2285384371.0
     },
     {
-      "code": "301133",
-      "name": "金钟股份",
-      "price": 24.97,
-      "pct_change": 14.541,
-      "amount": 173619195.0
+      "code": "301210",
+      "name": "金杨精密",
+      "price": 34.76,
+      "pct_change": 19.986,
+      "amount": 302671370.0
     },
     {
-      "code": "920593",
-      "name": "鼎智科技",
-      "price": 18.6,
-      "pct_change": 12.933,
-      "amount": 315639527.0
+      "code": "688651",
+      "name": "盛邦安全",
+      "price": 30.84,
+      "pct_change": 16.027,
+      "amount": 556805478.0
     },
     {
-      "code": "920092",
-      "name": "汉鑫科技",
-      "price": 39.7,
-      "pct_change": 12.784,
-      "amount": 291512218.0
+      "code": "688210",
+      "name": "统联精密",
+      "price": 26.09,
+      "pct_change": 15.545,
+      "amount": 373564821.0
     },
     {
-      "code": "688360",
-      "name": "德马科技",
-      "price": 19.49,
-      "pct_change": 12.14,
-      "amount": 464263299.0
+      "code": "688315",
+      "name": "诺禾致源",
+      "price": 19.1,
+      "pct_change": 15.06,
+      "amount": 498701379.0
     },
     {
-      "code": "688498",
-      "name": "源杰科技",
-      "price": 816.0,
-      "pct_change": 11.963,
-      "amount": 8306167675.0
+      "code": "301252",
+      "name": "同星科技",
+      "price": 64.71,
+      "pct_change": 14.693,
+      "amount": 1015028240.0
     },
     {
-      "code": "301629",
-      "name": "矽电股份",
-      "price": 205.53,
-      "pct_change": 11.592,
-      "amount": 839486807.0
+      "code": "300840",
+      "name": "酷特智能",
+      "price": 16.66,
+      "pct_change": 14.345,
+      "amount": 370228120.0
     }
   ],
   "top_losers": [
     {
       "code": "300949",
       "name": "奥雅股份",
-      "price": 48.9,
-      "pct_change": -16.524,
-      "amount": 602785231.0
+      "price": 42.65,
+      "pct_change": -12.781,
+      "amount": 416551406.0
     },
     {
-      "code": "688793",
-      "name": "倍轻松",
-      "price": 11.48,
-      "pct_change": -10.592,
-      "amount": 48769336.0
+      "code": "000926",
+      "name": "福星股份",
+      "price": 0.96,
+      "pct_change": -10.28,
+      "amount": 117932927.0
     },
     {
-      "code": "300559",
-      "name": "佳发教育",
-      "price": 10.35,
-      "pct_change": -10.312,
-      "amount": 221913689.0
+      "code": "600797",
+      "name": "浙大网新",
+      "price": 8.33,
+      "pct_change": -10.043,
+      "amount": 2668814205.0
+    },
+    {
+      "code": "603183",
+      "name": "建研院",
+      "price": 4.13,
+      "pct_change": -10.022,
+      "amount": 30913463.0
+    },
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "price": 10.08,
+      "pct_change": -10.0,
+      "amount": 2231678154.0
     },
     {
       "code": "000890",
       "name": "法尔胜",
-      "price": 5.82,
-      "pct_change": -10.046,
-      "amount": 562989970.0
+      "price": 5.24,
+      "pct_change": -9.966,
+      "amount": 330101108.0
     },
     {
       "code": "002685",
       "name": "华东重机",
-      "price": 8.33,
-      "pct_change": -10.043,
-      "amount": 153389453.0
+      "price": 7.5,
+      "pct_change": -9.964,
+      "amount": 3144102460.0
     },
     {
-      "code": "600396",
-      "name": "华电辽能",
-      "price": 9.05,
-      "pct_change": -10.04,
-      "amount": 1957497748.0
+      "code": "002506",
+      "name": "协鑫集成",
+      "price": 1.63,
+      "pct_change": -9.945,
+      "amount": 59609752.0
     },
     {
-      "code": "000721",
-      "name": "西安饮食",
-      "price": 8.97,
-      "pct_change": -10.03,
-      "amount": 442004074.0
+      "code": "000158",
+      "name": "常山北明",
+      "price": 18.4,
+      "pct_change": -9.76,
+      "amount": 7697655163.0
     },
     {
-      "code": "000978",
-      "name": "桂林旅游",
-      "price": 5.92,
-      "pct_change": -10.03,
-      "amount": 606873233.0
-    },
-    {
-      "code": "603137",
-      "name": "恒尚节能",
-      "price": 13.73,
-      "pct_change": -10.026,
-      "amount": 134659532.0
-    },
-    {
-      "code": "000530",
-      "name": "冰山冷热",
-      "price": 11.13,
-      "pct_change": -10.024,
-      "amount": 767837440.0
+      "code": "000656",
+      "name": "金科股份",
+      "price": 0.57,
+      "pct_change": -9.524,
+      "amount": 9063342.0
     }
   ],
-  "calculation_started_at": "2026-12-17T03:12:36+08:00"
+  "calculation_started_at": "2026-12-17T15:21:44+08:00"
 }
