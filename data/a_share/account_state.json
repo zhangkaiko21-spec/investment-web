@@ -1,10 +1,25 @@
 {
   "strategy": "周月箱体复利战法2.1",
   "initial_capital": 10000.0,
-  "cash": 9355.25,
-  "market_value": 0.0,
-  "equity": 9355.25,
-  "holdings": [],
+  "cash": 3842.19,
+  "market_value": 5508.0,
+  "equity": 9350.19,
+  "holdings": [
+    {
+      "code": "001227",
+      "name": "兰州银行",
+      "shares": 2700,
+      "cost": 2.04,
+      "buy_fees": 5.06,
+      "buy_time": "2026-12-18T14:41:15+08:00",
+      "target_price": 2.1114,
+      "stop_price": 2.0198,
+      "source_candidate_score": 80.477,
+      "breach_count": 0,
+      "last_price": 2.04,
+      "market_value": 5508.0
+    }
+  ],
   "cycle": {
     "id": 5,
     "start": "2026-12-07",
@@ -253,6 +268,22 @@
       "net_cash": 5248.32,
       "realized_pnl": -756.74,
       "reason": "本轮到期强制结算"
+    },
+    {
+      "id": "2026-12-18-BUY-001227-2700-2.0400",
+      "timestamp": "2026-12-18T14:41:15+08:00",
+      "action": "BUY",
+      "code": "001227",
+      "name": "兰州银行",
+      "shares": 2700,
+      "price": 2.04,
+      "gross": 5508.0,
+      "fees": 5.06,
+      "net_cash": -5513.06,
+      "reason": "箱体下沿候选，符合周月箱体复利战法2.1",
+      "candidate_score": 80.477,
+      "target_price": 2.1114,
+      "stop_price": 2.0198
     }
   ],
   "completed_cycles": [
@@ -295,8 +326,8 @@
   ],
   "locked_realized_pnl": 457.53,
   "realized_pnl": -644.75,
-  "updated_at": "2026-12-17T23:23:19+08:00",
-  "market_date": "2026-12-17",
-  "generated_at": "2026-12-17T23:23:19+08:00",
-  "calculation_started_at": "2026-12-17T23:08:23+08:00"
+  "updated_at": "2026-12-18T14:41:15+08:00",
+  "market_date": "2026-12-18",
+  "generated_at": "2026-12-18T14:41:15+08:00",
+  "calculation_started_at": "2026-12-18T14:40:11+08:00"
 }
