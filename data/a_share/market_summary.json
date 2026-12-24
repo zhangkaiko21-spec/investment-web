@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T15:29:18+08:00",
+  "generated_at": "2026-12-24T16:59:26+08:00",
   "stocks": 5384,
   "up": 2894,
   "down": 2258,
   "flat": 232,
-  "total_amount": 1197525717850.0,
+  "total_amount": 1197527077850.0,
   "top_gainers": [
     {
       "code": "920906",
@@ -149,5 +149,5 @@
       "amount": 27947784.0
     }
   ],
-  "calculation_started_at": "2026-12-24T15:29:18+08:00"
+  "calculation_started_at": "2026-12-24T16:59:26+08:00"
 }
