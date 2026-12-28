@@ -1,50 +1,76 @@
 {
-  "generated_at": "2026-12-29T01:17:34+08:00",
+  "generated_at": "2026-12-29T03:19:18+08:00",
   "market_date": "2026-12-29",
   "ok": true,
   "pipeline_ok": true,
   "trade_allowed": false,
-  "requested_mode": "intraday",
-  "effective_mode": "intraday",
-  "mode_reason": "intraday observation",
+  "requested_mode": "bootstrap",
+  "effective_mode": "bootstrap",
+  "mode_reason": "history maintenance",
   "market_session": "pre_open",
-  "elapsed_seconds": 56.01,
+  "elapsed_seconds": 622.71,
   "spot_count": 5386,
   "candidate_count": 0,
   "primary_source": "sina_spot",
   "sources": [
     {
+      "name": "eastmoney_spot",
+      "ok": false,
+      "records": 0,
+      "error": "https://82.push2.eastmoney.com/api/qt/clist/get: insufficient records 100 | https://69.push2.eastmoney.com/api/qt/clist/get: insufficient records 100 | https://push2.eastmoney.com/api/qt/clist/get: insufficient records 100",
+      "timestamp": "2026-12-29T03:09:03+08:00"
+    },
+    {
       "name": "sina_spot",
       "ok": true,
       "records": 5386,
       "error": null,
-      "timestamp": "2026-12-29T01:17:31+08:00"
+      "timestamp": "2026-12-29T03:09:55+08:00"
     },
     {
       "name": "tencent_quote",
       "ok": true,
       "records": 12,
       "error": null,
-      "timestamp": "2026-12-29T01:17:34+08:00"
+      "timestamp": "2026-12-29T03:19:18+08:00"
     }
   ],
   "history": {
-    "policy": "read_only_intraday",
+    "policy": "rotating_oldest_first",
     "eligible": 3034,
-    "requested": 0,
-    "refreshed": 0,
-    "cached": 5182,
-    "eligible_covered": 3022,
-    "coverage_pct": 99.6,
-    "errors": []
+    "requested": 1200,
+    "refreshed": 618,
+    "cached": 5183,
+    "errors": [
+      "301660:tencent history insufficient: 55",
+      "301718:tencent history insufficient: 48",
+      "688827:tencent history insufficient: 35",
+      "688815:tencent history insufficient: 2",
+      "920157:tencent history insufficient: 0",
+      "301569:tencent history insufficient: 53",
+      "688845:tencent history insufficient: 19",
+      "001381:tencent history insufficient: 40",
+      "920097:tencent history insufficient: 0",
+      "301639:tencent history insufficient: 4",
+      "001246:tencent history insufficient: 59",
+      "605365:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh605365%2Cday%2C%2C%2C120%2Cqfq",
+      "600191:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600191%2Cday%2C%2C%2C120%2Cqfq",
+      "300588:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300588%2Cday%2C%2C%2C120%2Cqfq",
+      "688229:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688229%2Cday%2C%2C%2C120%2Cqfq",
+      "688631:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh688631%2Cday%2C%2C%2C120%2Cqfq",
+      "301027:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz301027%2Cday%2C%2C%2C120%2Cqfq",
+      "300203:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300203%2Cday%2C%2C%2C120%2Cqfq",
+      "003012:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz003012%2Cday%2C%2C%2C120%2Cqfq",
+      "601096:request failed: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get: 501 Server Error: Not Implemented for url: https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601096%2Cday%2C%2C%2C120%2Cqfq"
+    ]
   },
   "freshness": {
-    "quote_received_at": "2026-12-29T01:16:38+08:00",
+    "quote_received_at": "2026-12-29T03:08:56+08:00",
     "fresh": true,
     "maximum_trade_age_seconds": 900
   },
   "data_freshness_note": "本次全市场行情源为sina_spot；最终候选使用腾讯报价交叉验证。券商App与公开源冲突时，以券商App为最终执行依据。",
   "invariants_ok": true,
-  "started_at": "2026-12-29T01:16:38+08:00",
-  "validated_at": "2026-12-29T01:17:34+08:00"
+  "started_at": "2026-12-29T03:08:56+08:00",
+  "validated_at": "2026-12-29T03:19:18+08:00"
 }
